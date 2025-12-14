@@ -1,0 +1,13 @@
+kagglehub
+pandas
+matplotlib
+seaborn
+transformers==4.47.1
+sentence-transformers
+langchain-huggingface
+langchain-community
+langchain-chroma
+langchain-text-splitters
+gradio
+notebook
+ipywidgets
