@@ -2,13 +2,15 @@
 
 A sophisticated book recommendation engine that goes beyond simple keyword matching. By leveraging Large Language Models (LLMs) and Vector Search, this application understands the meaning and emotional tone of your query to provide highly relevant book suggestions.
 
-![App Screenshot](path/to/your/screenshot.png)
+<img width="1861" height="712" alt="Screenshot 2025-12-14 213758" src="https://github.com/user-attachments/assets/7e3ed676-6ae1-4a04-9137-c1a05a226ae7" />
+
 
 ## 🚀 Project Overview
 
 Traditional recommendation systems often rely on exact keyword matches or collaborative filtering. This project implements a content-based semantic search system that allows users to find books by describing a plot, a feeling, or a vibe in natural language.
 
 Furthermore, it enriches the recommendation process by analyzing the emotional tone of book descriptions (e.g., "Suspenseful", "Sad", "Joyful") and classifying books into broad categories (Fiction vs. Non-fiction) using zero-shot classification.
+
 
 ## Key Features
 
@@ -17,6 +19,7 @@ Furthermore, it enriches the recommendation process by analyzing the emotional t
 - **Zero-Shot Classification**: Automatically classifies books as "Fiction" or "Non-fiction" without a pre-trained label set, using BART-Large-MNLI. This enables intelligent categorization without manual labeling.
 - **Interactive UI**: A user-friendly web interface built with Gradio for real-time recommendations. Users can input queries, apply filters, and receive instant results.
 - **Comprehensive Dataset**: Works with 7,000+ books with rich metadata including titles, authors, descriptions, ratings, and publication information.
+
 
 ## 🛠️ Tech Stack & Architecture
 
@@ -68,6 +71,7 @@ The recommendation system follows a sophisticated multi-stage pipeline:
    - Re-ranking results based on combined similarity and filter scores
    - Presenting final recommendations with relevance scores
 
+
 ## 📂 Project Structure
 
 ```
@@ -89,6 +93,7 @@ semantic-book-recommender/
 ├── requirements.txt           # Python dependencies
 └── README.md                  # This file
 ```
+
 
 ## 💻 Installation & Usage
 
@@ -119,6 +124,7 @@ python gradio-dashboard.py
 4. **Open in Browser**
 
 Navigate to the local URL displayed in terminal (typically `http://127.0.0.1:7860`)
+
 
 ## 📊 Data Source
 
